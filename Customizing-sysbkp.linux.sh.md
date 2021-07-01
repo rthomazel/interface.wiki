@@ -1,3 +1,13 @@
+# How to customize my backup script for your system
+
+[script link](https://github.com/tcodes0/interface/blob/f21f6ddc838e98e43f305bb20cef110da9b878d8/sysbkp.linux.sh)
+
+I have a system partition mounted on / and a boot partition (efi system) mounted under /boot.
+system is formated with something like EXT-4 or BTRFS.
+efi system is FAT-32.
+
+In another disk, I have two partitions formatted with the same FS and same size, labels "Archbak" and "EFI-HARD" on my system. The script clones the linux to the backup partitions, including /boot.
+
 - change LHOME variable to be your home folder
 - change "Archbak" to your backup partition name inside strings
 - change "EFI-HARD" to your backup efi-partition name inside strings
